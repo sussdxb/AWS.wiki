@@ -16,7 +16,9 @@ o Architectural trade-off decisions (e.g., high availability vs. cost, Amazon Re
 o Hybrid IT architectures (e.g., Direct Connect, Storage Gateway, VPC, Directory Services)
 o Elasticity and scalability (e.g., Auto Scaling, SQS, ELB, CloudFront)
 {{{{{{{{{{{{{{{{{{{{{{{{{{{{{{}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}
-**### **2 Domain 2.0: Implementation/Deployment****
+
+2 Domain 2.0: Implementation/Deployment
+
 2.1 Identify the appropriate techniques and methods using Amazon EC2, Amazon S3, AWS Elastic Beanstalk, AWS CloudFormation, AWS OpsWorks, Amazon Virtual Private Cloud (VPC), and AWS Identity and Access Management (IAM) to code and implement a cloud solution.
 Content may include the following:
 • Configure an Amazon Machine Image (AMI)
@@ -25,6 +27,7 @@ Content may include the following:
 • Launch instances across the AWS global infrastructure
 • Configure IAM policies and best practices
 ********************************************************************************************
+
 3 Domain 3.0: Data Security
 3.1 Recognize and implement secure practices for optimum cloud deployment and maintenance.
 Content may include the following:
